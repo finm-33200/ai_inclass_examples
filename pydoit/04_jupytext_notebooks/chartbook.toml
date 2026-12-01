@@ -10,7 +10,7 @@ os_compatibility = [
     "Linux",
     "macOS",
 ]
-requires_chartbook = ">=0.4.0"
+requires_chartbook = ">=0.6.0"
 
 [notebooks.01_example_notebook_interactive]
 name = "GDP Over Time"
